@@ -1,0 +1,136 @@
+from models import Product
+
+products = [
+    Product(
+        id=1, name="Laptop", description="14 inch ultrabook", price=899.99, quantity=10
+    ),
+    Product(
+        id=2,
+        name="Mechanical Keyboard",
+        description="RGB backlit keyboard",
+        price=79.50,
+        quantity=25,
+    ),
+    Product(
+        id=3,
+        name="Wireless Mouse",
+        description="Ergonomic bluetooth mouse",
+        price=29.99,
+        quantity=40,
+    ),
+    Product(
+        id=4,
+        name="Monitor",
+        description="24 inch IPS display",
+        price=199.99,
+        quantity=15,
+    ),
+    Product(
+        id=5,
+        name="USB-C Hub",
+        description="Multiport adapter",
+        price=49.99,
+        quantity=30,
+    ),
+    Product(
+        id=6,
+        name="External SSD",
+        description="1TB portable SSD",
+        price=129.99,
+        quantity=20,
+    ),
+    Product(
+        id=7, name="Webcam", description="1080p HD webcam", price=59.99, quantity=18
+    ),
+    Product(
+        id=8,
+        name="Headphones",
+        description="Noise cancelling headphones",
+        price=149.99,
+        quantity=12,
+    ),
+    Product(
+        id=9,
+        name="Smartphone",
+        description="128GB Android phone",
+        price=499.99,
+        quantity=8,
+    ),
+    Product(
+        id=10,
+        name="Tablet",
+        description="10 inch tablet device",
+        price=299.99,
+        quantity=14,
+    ),
+    Product(
+        id=11,
+        name="Smartwatch",
+        description="Fitness tracking watch",
+        price=199.00,
+        quantity=22,
+    ),
+    Product(
+        id=12,
+        name="Router",
+        description="Dual band WiFi router",
+        price=89.99,
+        quantity=16,
+    ),
+    Product(
+        id=13,
+        name="Printer",
+        description="Wireless inkjet printer",
+        price=159.99,
+        quantity=9,
+    ),
+    Product(
+        id=14,
+        name="Desk Lamp",
+        description="LED adjustable lamp",
+        price=39.99,
+        quantity=35,
+    ),
+    Product(
+        id=15,
+        name="Office Chair",
+        description="Ergonomic swivel chair",
+        price=249.99,
+        quantity=7,
+    ),
+    Product(
+        id=16,
+        name="Microphone",
+        description="USB condenser mic",
+        price=89.00,
+        quantity=19,
+    ),
+    Product(
+        id=17,
+        name="Power Bank",
+        description="20000mAh fast charging",
+        price=45.50,
+        quantity=28,
+    ),
+    Product(
+        id=18,
+        name="Graphics Card",
+        description="Mid range GPU",
+        price=399.99,
+        quantity=5,
+    ),
+    Product(
+        id=19,
+        name="Motherboard",
+        description="ATX gaming motherboard",
+        price=179.99,
+        quantity=11,
+    ),
+    Product(
+        id=20,
+        name="CPU Cooler",
+        description="Air cooling system",
+        price=59.99,
+        quantity=17,
+    ),
+]

@@ -1,0 +1,13 @@
+[project]
+name = "fastapi-learning"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "black>=26.1.0",
+    "fastapi>=0.129.1",
+    "psycopg2>=2.9.11",
+    "sqlalchemy>=2.0.46",
+    "uvicorn>=0.41.0",
+]
